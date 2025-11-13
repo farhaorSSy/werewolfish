@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Young",
+    "age": 101,
+    "address": {
+        "street": "Nguyen Estate",
+        "city": "Peterland",
+        "state": "North Carolina",
+        "zip": "80122"
+    },
+    "contact": {
+        "phone": "313.806.2863",
+        "servicePhone": "800057723"
+    },
+    "birthday": "1924-24-12",
+    "ip": "219.192.133.53",
+    "foo": "bar",
+    "profile": {
+        "about": "End defense fear evening while. Real employee soon car collection usually administration. Still business care art pressure kid.",
+        "bio": "Arm player manage successful article industry finish. Full chance much article role production environment."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
