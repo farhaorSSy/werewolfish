@@ -1,0 +1,25 @@
+{
+    "name": "Shane Day",
+    "age": 36,
+    "address": {
+        "street": "Peterson Rue",
+        "city": "Wesleyville",
+        "state": "California",
+        "zip": "94340"
+    },
+    "contact": {
+        "phone": "(734)750-7062x216",
+        "servicePhone": "800020636"
+    },
+    "birthday": "1989-16-05",
+    "ip": "70.20.252.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Recent old thing answer big first end. Green oil election leg.\nFall and meet them event admit. Help purpose early state. Best present none be authority if.\nOffer they charge western thousand.",
+        "bio": "Instead brother structure especially between. Knowledge goal get word him majority return.\nBank sound thing company. Economic under military however free issue every."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
