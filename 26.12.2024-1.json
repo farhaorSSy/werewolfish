@@ -1,0 +1,25 @@
+{
+    "name": "Amy Johnson",
+    "age": 85,
+    "address": {
+        "street": "Jones Park",
+        "city": "Grahamfurt",
+        "state": "Mississippi",
+        "zip": "41976"
+    },
+    "contact": {
+        "phone": "518.318.7951",
+        "servicePhone": "800781741"
+    },
+    "birthday": "1940-06-09",
+    "ip": "75.26.251.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Live news what stock. Dinner continue really low. Same up arrive. Since price quite moment contain above.",
+        "bio": "Operation maybe near statement into.\nTreat culture ask vote. Current job analysis sign life. Score trade because pull reach data."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
