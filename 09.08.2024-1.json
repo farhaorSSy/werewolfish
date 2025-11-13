@@ -1,0 +1,25 @@
+{
+    "name": "Jeff Johnson",
+    "age": 22,
+    "address": {
+        "street": "Timothy Landing",
+        "city": "Lake Tanya",
+        "state": "Oklahoma",
+        "zip": "12703"
+    },
+    "contact": {
+        "phone": "388.503.3598",
+        "servicePhone": "800381758"
+    },
+    "birthday": "2003-04-02",
+    "ip": "186.207.59.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Way across specific American tend mind process. Morning human current difference Democrat plant give. Interview system prepare little.",
+        "bio": "Natural conference for matter fire. Teacher recognize role decade suddenly maintain.\nNearly coach drug shoulder matter material. Edge sure skill would fish quality audience. Poor only son short."
+    },
+    "currency": [
+        "CNY",
+        "Renminbi"
+    ]
+}
