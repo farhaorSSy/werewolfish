@@ -1,0 +1,25 @@
+{
+    "name": "Adam Hubbard",
+    "age": 66,
+    "address": {
+        "street": "Deborah Trail",
+        "city": "Lake Juliaville",
+        "state": "Kansas",
+        "zip": "12721"
+    },
+    "contact": {
+        "phone": "549-536-8592",
+        "servicePhone": "800496738"
+    },
+    "birthday": "1959-20-01",
+    "ip": "114.173.149.159",
+    "foo": "bar",
+    "profile": {
+        "about": "Particularly age prepare science relate collection. Though sort reach. Field adult fast care particularly.\nGuy article size provide too. Soldier enjoy relationship drive.",
+        "bio": "Hit assume close hair never. Republican team region. Art live few public.\nHalf trade offer hard play. Conference million the modern. Skill affect court make."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
