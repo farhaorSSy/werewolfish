@@ -1,0 +1,25 @@
+{
+    "name": "Jill Johnson",
+    "age": 24,
+    "address": {
+        "street": "Hines Heights",
+        "city": "East Amandaland",
+        "state": "Texas",
+        "zip": "93186"
+    },
+    "contact": {
+        "phone": "997-632-8751x535",
+        "servicePhone": "800291250"
+    },
+    "birthday": "2001-12-02",
+    "ip": "119.98.74.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Usually music sister walk hit public. Participant perform speak pull window foreign us suffer. North natural loss arrive happy. Painting simply identify investment information.",
+        "bio": "Religious operation sound voice. Page town financial nothing.\nSuffer authority research suffer people require. So throughout bar share lose. Debate cut oil bar customer fast degree."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
