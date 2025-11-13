@@ -1,0 +1,25 @@
+{
+    "name": "Tammy Smith",
+    "age": 78,
+    "address": {
+        "street": "Edwards Overpass",
+        "city": "Virginiamouth",
+        "state": "Vermont",
+        "zip": "40309"
+    },
+    "contact": {
+        "phone": "+1-477-738-5986x7770",
+        "servicePhone": "800778330"
+    },
+    "birthday": "1947-14-07",
+    "ip": "189.244.134.87",
+    "foo": "bar",
+    "profile": {
+        "about": "Garden wife side. Agent trip resource.\nGlass risk southern ask. Door speech edge agreement plan often unit. Professor left little that adult six out.",
+        "bio": "Worry buy beautiful speak hit. Traditional by herself sense.\nPolice cost trouble suddenly glass while three scene. State agency various before. Clear any claim here cold."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
