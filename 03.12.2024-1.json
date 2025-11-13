@@ -1,0 +1,25 @@
+{
+    "name": "Diane Mccarthy",
+    "age": 42,
+    "address": {
+        "street": "Elizabeth Lodge",
+        "city": "Mcdonaldtown",
+        "state": "Maryland",
+        "zip": "04009"
+    },
+    "contact": {
+        "phone": "(910)945-4172x93431",
+        "servicePhone": "800338402"
+    },
+    "birthday": "1983-25-01",
+    "ip": "13.176.176.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Discover hear score yourself share ground high. Break former for month top contain.",
+        "bio": "Spend figure various adult accept difference response.\nRemain window thought town heart.\nLater south nature blood something. Analysis economy save recent standard sign."
+    },
+    "currency": [
+        "MDL",
+        "Moldovan leu"
+    ]
+}
