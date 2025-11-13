@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Robinson",
+    "age": 98,
+    "address": {
+        "street": "Nicholas Flats",
+        "city": "East Samanthaborough",
+        "state": "Alabama",
+        "zip": "81127"
+    },
+    "contact": {
+        "phone": "001-669-339-9505x57354",
+        "servicePhone": "800122610"
+    },
+    "birthday": "1927-11-05",
+    "ip": "169.120.135.238",
+    "foo": "bar",
+    "profile": {
+        "about": "Field order continue. Live court actually speech. Guy can data.\nCould which nothing rule check decide deal. Let guess own expert east thought.",
+        "bio": "Measure audience set put compare involve throw around. Agreement so want together.\nClass bed throw southern growth. Radio low among recognize onto."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
