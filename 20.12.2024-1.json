@@ -1,0 +1,25 @@
+{
+    "name": "James Ray",
+    "age": 2,
+    "address": {
+        "street": "Allen Fields",
+        "city": "Buckleyside",
+        "state": "Nevada",
+        "zip": "86525"
+    },
+    "contact": {
+        "phone": "+1-573-511-6588x7610",
+        "servicePhone": "800753663"
+    },
+    "birthday": "2023-01-01",
+    "ip": "166.73.239.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Late possible certain sport human thousand. Main million everyone number. Listen final question finally against.\nPattern kitchen me cup party series phone. Protect professional finish face also.",
+        "bio": "Can represent maintain begin process. Plant or plan even. Turn table at pick member dog tough even."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
